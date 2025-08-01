@@ -1,0 +1,33 @@
+"use client";
+import Toga from "../../components/toga";
+import SettingsIcon from "../../components/settings";
+import ActivityIcon from "../../components/activity";
+import { useRouter } from "next/navigation";
+
+export default function Activity() {
+  const router = useRouter();
+
+  return (
+    <div className="relative h-[100vh] bg-blue-900">
+      <div className="flex h-[10vh] items-center justify-center rounded-b-4xl bg-blue-600">
+        <input
+          className="custom-shadow font-press h-[5vh] w-[90vw] rounded-md border-[3px] border-white px-5"
+          type="text"
+          placeholder="Search Folder"
+        ></input>
+      </div>
+      <div className="h-[80vh]"></div>
+      <div className="flex h-[10vh] items-center justify-between rounded-t-4xl bg-blue-600 px-10">
+        <button onClick={() => router.replace("/activity")}>
+          <ActivityIcon></ActivityIcon>
+        </button>
+        <button onClick={() => router.replace("/")}>
+          <Toga></Toga>
+        </button>
+        <button onClick={() => router.replace("/settings")}>
+          <SettingsIcon></SettingsIcon>
+        </button>
+      </div>
+    </div>
+  );
+}
