@@ -10,7 +10,7 @@ export default function Home() {
 
   return (
     <div className="relative h-[100vh] bg-blue-900">
-      <div className="position absolute right-[25px] bottom-[110px] flex h-[80px] w-[80px] items-center justify-center rounded-2xl bg-white">
+      <div className="position absolute right-[25px] bottom-[110px] flex h-[80px] w-[80px] items-center justify-center rounded-2xl bg-white md:right-[40vw]">
         <FolderAdd></FolderAdd>
       </div>
       <div className="flex h-[10vh] items-center justify-center rounded-b-4xl bg-blue-600">
@@ -21,7 +21,7 @@ export default function Home() {
         ></input>
       </div>
       <div className="h-[80vh]"></div>
-      <div className="flex h-[10vh] items-center justify-between rounded-t-4xl bg-blue-600 px-10">
+      <div className="flex h-[10vh] items-center justify-between rounded-t-4xl bg-blue-600 px-10 md:mx-[40vw]">
         <button onClick={() => router.replace("/activity")}>
           <ActivityIcon></ActivityIcon>
         </button>
